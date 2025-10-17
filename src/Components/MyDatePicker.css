@@ -1,0 +1,63 @@
+.pre-selected-training-date {
+  background-color: red;
+  border-radius: 50%;
+  color: white;
+}
+
+/* if i click training date */
+.selected-training-date {
+  background-color: rgb(8, 208, 8);
+  border-radius: 80%;
+  color: blue;
+}
+
+/* Selected date */
+.selected-start-date {
+  border: 2px solid black; 
+  background-color: #04115c;
+  color: white;
+  border-radius: 20%;
+}
+
+/* for past dates */
+.past-date {
+  color: rgb(148, 154, 155);
+}
+
+/* ? */
+.future-date {
+  color: #555;
+}
+
+/* for dates which have training */
+.day-after-highlighted-date {
+  background-color: rgb(97, 135, 186);
+  color: rgb(228, 17, 17); 
+  border-radius: 15%;
+}
+
+/* Today's date */
+.today-date {
+  background-color: rgb(30, 109, 27);
+  color: white;
+  border-radius: 50%;
+    border: 2px solid black; 
+
+  font-weight: bold;
+}
+
+/* custom_datepicker.css */
+
+.react-datepicker__day--selected {
+  background-color: #774fb8; 
+  color: #fff; 
+}
+.react-datepicker__day--selected:hover, 
+.react-datepicker__day--keyboard-selected {
+  background-color: #83c798; 
+  color: #000; 
+}
+
+.react-datepicker__day:hover {
+  background-color: #0869e7e0;
+}
